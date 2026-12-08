@@ -1,0 +1,15 @@
+[package]
+name = "ascii-mandelbrot"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "Animated Mandelbrot fractal in the terminal"
+
+[dependencies]
+crossterm = "0.29"
+num-bigint = "0.4"
+num-traits = "0.2"
+
+# The zoom tests iterate deep enough to need optimized arithmetic.
+[profile.test]
+opt-level = 2
